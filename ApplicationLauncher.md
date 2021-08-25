@@ -13,9 +13,8 @@ There is an official git package available in the AUR: [ross-applicationlauncher
 
 ## Dependencies
 
-- Qt5 [Widgets, DBus, LinguistTools, X11Extras (optional)]
+- Qt5 [Widgets, DBus, LinguistTools]
 - libqtxdg
-- libx11 (optional)
 
 ## Compilation
 
