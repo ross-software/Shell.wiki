@@ -2,7 +2,7 @@
 ### Void Linux
 Add the package repository:
 ```bash
-echo "repository=https://github.com/rosssoftware/Void-Packages/raw/master/" > /etc/xbps.d/ross.conf
+echo "repository=https://github.com/rosssoftware/Void-Packages/raw/master" > /etc/xbps.d/ross.conf
 ```
 Then install the package:
 ```bash
