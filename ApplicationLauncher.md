@@ -27,10 +27,11 @@ sudo make install
 ```
 
 ## Usage
+At first you need to launch it with the command `ApplicationLauncher` or add it as an autostart program.
 
-With the recommended window manager configurations the keyboard shortcut for toggling the ApplicationLauncher is <kbd>Super</kbd> + <kbd>Q</kbd>.
-
-You can toggle the application launcher manually using dbus with the following command:
+Then you can toggle the application launcher manually using dbus with the following command:
 ```bash
 dbus-send --dest=org.ROSS.ApplicationLauncher --type=method_call /App org.ROSS.ApplicationLauncher.toggle
 ```
+
+If you're running the recommended window manager configurations the keyboard shortcut for toggling the ApplicationLauncher is <kbd>Super</kbd> + <kbd>Q</kbd>.
